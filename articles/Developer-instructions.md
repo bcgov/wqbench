@@ -23,6 +23,7 @@ update and redeploy the shinyapp can be found
     [`wqb_create_data_set()`](https://bcgov.github.io/wqbench/reference/wqb_create_data_set.md):
 
 ``` r
+
 devtools::load_all()
 
 wqb_create_data_set(

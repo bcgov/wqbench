@@ -18,6 +18,8 @@ Useful links:
 
 Authors:
 
+- Angeline Tillmanns <Angeline.Tillmanns@gov.bc.ca>
+
 - Ayla Pearson <ayla@poissonconsulting.ca>
   ([ORCID](https://orcid.org/0000-0001-7388-1222))
 

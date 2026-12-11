@@ -1,10 +1,10 @@
-pandoc: 3.1.11
-pkgdown: 2.2.0
+pandoc: 3.8.3
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   Developer-instructions: Developer-instructions.html
   update-add-data-template: update-add-data-template.html
-last_built: 2026-03-31T17:17Z
+last_built: 2026-12-11T15:57Z
 urls:
   reference: https://bcgov.github.io/wqbench/reference
   article: https://bcgov.github.io/wqbench/articles

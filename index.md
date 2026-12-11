@@ -6,6 +6,7 @@ water quality benchmarks.
 ## Installation
 
 ``` r
+
 # install.packages("devtools")
 devtools::install_github("bcgov/wqbench")
 ```
@@ -13,6 +14,7 @@ devtools::install_github("bcgov/wqbench")
 ## Workflow
 
 ``` r
+
 library(wqbench)
 ```
 
@@ -37,24 +39,28 @@ The default argument for:
   available on the website.
 
 ``` r
+
 data_set <- wqb_create_data_set()
 ```
 
 The data set can be read in after it has been created.
 
 ``` r
+
 data_set <- readRDS("~/Ecotoxicology/ecotox_db/ecotox_ascii_09_12_2024.rds")
 ```
 
 ### Generate Benchmark
 
 ``` r
+
 set.seed(101)
 ```
 
 #### Deterministic Example
 
 ``` r
+
 data <- wqb_filter_chemical(wqbenchdata::aquatic_data, "100016")
 data <- wqb_benchmark_method(data)
 
@@ -76,6 +82,7 @@ To calculate the benchmark for the chemical, divide the critical
 toxicity value (ctv) by the assessment factors.
 
 ``` r
+
 benchmark <- ctv / (data_agg$af_bc_species * data_agg$af_salmon * data_agg$af_planktonic * data_agg$af_variation)
 benchmark
 ```
@@ -89,6 +96,7 @@ benchmark
 columns will always be blank .
 
 ``` r
+
 # Plot data set
 wqb_plot(data)
 ```
@@ -96,6 +104,7 @@ wqb_plot(data)
 ![](README_files/figure-gfm/unnamed-chunk-8-1.png)
 
 ``` r
+
 # Plot the results
 wqb_plot_det(data_agg)
 ```
@@ -105,6 +114,7 @@ wqb_plot_det(data_agg)
 #### SSD Example
 
 ``` r
+
 data <- wqb_filter_chemical(wqbenchdata::aquatic_data, "1071836")
 data <- wqb_benchmark_method(data)
 
@@ -126,6 +136,7 @@ To calculate the benchmark for the chemical, divide the critical
 toxicity value (ctv) by the assessment factors.
 
 ``` r
+
 benchmark <- ctv / (data_agg$af_bc_species * data_agg$af_salmon * data_agg$af_planktonic * data_agg$af_variation)
 benchmark
 ```
@@ -138,6 +149,7 @@ benchmark
 *SSD* method can generate a lower and upper confidence interval.
 
 ``` r
+
 # Plot data set
 wqb_plot(data)
 ```
@@ -145,6 +157,7 @@ wqb_plot(data)
 ![](README_files/figure-gfm/unnamed-chunk-12-1.png)
 
 ``` r
+
 # Plot the results
 fit <- wqb_ssd_fit(data_agg)
 wqb_plot_ssd(data_agg, fit)
@@ -155,6 +168,7 @@ wqb_plot_ssd(data_agg, fit)
 #### Summary Tables
 
 ``` r
+
 wqb_summary_trophic_species(data_agg)
 ```
 
@@ -170,6 +184,7 @@ wqb_summary_trophic_species(data_agg)
 ```
 
 ``` r
+
 wqb_summary_trophic_groups(data_agg)
 ```
 
@@ -184,6 +199,7 @@ wqb_summary_trophic_groups(data_agg)
 ```
 
 ``` r
+
 wqb_summary_af(data_agg)
 ```
 
